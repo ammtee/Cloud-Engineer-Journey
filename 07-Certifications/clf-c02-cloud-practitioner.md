@@ -1,6 +1,6 @@
 # AWS Certified Cloud Practitioner (CLF-C02)
 
-**Status:** 🔄 In Progress
+**Status:** Earned
 
 ## Exam Overview
 
@@ -24,31 +24,31 @@
 ## Study Plan Checklist
 
 ### Domain 1: Cloud Concepts
-- [ ] AWS Well-Architected Framework (6 pillars)
-- [ ] Benefits of cloud computing (elasticity, agility, economies of scale)
-- [ ] Cloud deployment models (public, private, hybrid)
-- [ ] Cloud economics (CapEx vs. OpEx)
+- [x] AWS Well-Architected Framework (6 pillars)
+- [x] Benefits of cloud computing (elasticity, agility, economies of scale)
+- [x] Cloud deployment models (public, private, hybrid)
+- [x] Cloud economics (CapEx vs. OpEx)
 
 ### Domain 2: Security and Compliance
-- [ ] AWS Shared Responsibility Model
-- [ ] IAM fundamentals (see [04-AWS/iam.md](../04-AWS/iam.md))
-- [ ] AWS compliance programs (overview level, not deep detail)
-- [ ] AWS Trusted Advisor, AWS Artifact
-- [ ] DDoS protection basics (AWS Shield, WAF — awareness level)
+- [x] AWS Shared Responsibility Model
+- [x] IAM fundamentals (see [04-AWS/iam.md](../04-AWS/iam.md))
+- [x] AWS compliance programs (overview level, not deep detail)
+- [x] AWS Trusted Advisor, AWS Artifact
+- [x] DDoS protection basics (AWS Shield, WAF; awareness level)
 
 ### Domain 3: Cloud Technology and Services
-- [ ] Core compute: EC2, Lambda, ECS (see [04-AWS/ec2.md](../04-AWS/ec2.md), [04-AWS/lambda.md](../04-AWS/lambda.md))
-- [ ] Core storage: S3, EBS, EFS (see [04-AWS/s3.md](../04-AWS/s3.md))
-- [ ] Core networking: VPC, Route 53, CloudFront (see [04-AWS/vpc.md](../04-AWS/vpc.md))
-- [ ] Core databases: RDS, DynamoDB (see [04-AWS/rds.md](../04-AWS/rds.md))
-- [ ] AWS Global Infrastructure (Regions, Availability Zones, Edge Locations)
-- [ ] Management tools overview (CloudWatch, CloudTrail, CloudFormation)
+- [x] Core compute: EC2, Lambda, ECS (see [04-AWS/ec2.md](../04-AWS/ec2.md), [04-AWS/lambda.md](../04-AWS/lambda.md))
+- [x] Core storage: S3, EBS, EFS (see [04-AWS/s3.md](../04-AWS/s3.md))
+- [x] Core networking: VPC, Route 53, CloudFront (see [04-AWS/vpc.md](../04-AWS/vpc.md))
+- [x] Core databases: RDS, DynamoDB (see [04-AWS/rds.md](../04-AWS/rds.md))
+- [x] AWS Global Infrastructure (Regions, Availability Zones, Edge Locations)
+- [x] Management tools overview (CloudWatch, CloudTrail, CloudFormation)
 
 ### Domain 4: Billing, Pricing, and Support
-- [ ] AWS Free Tier
-- [ ] AWS Pricing Calculator, Cost Explorer, Budgets
-- [ ] Support plan tiers (Basic, Developer, Business, Enterprise)
-- [ ] Consolidated Billing / AWS Organizations basics
+- [x] AWS Free Tier
+- [x] AWS Pricing Calculator, Cost Explorer, Budgets
+- [x] Support plan tiers (Basic, Developer, Business, Enterprise)
+- [x] Consolidated Billing / AWS Organizations basics
 
 ## Key Concepts to Memorize
 
@@ -56,7 +56,7 @@
 - AWS is responsible for security **of** the cloud (hardware, infrastructure, physical security)
 - The customer is responsible for security **in** the cloud (data, IAM configuration, OS patching on EC2, network configuration)
 
-**Well-Architected Framework — 6 Pillars:**
+**Well-Architected Framework: 6 Pillars:**
 1. Operational Excellence
 2. Security
 3. Reliability
@@ -76,12 +76,4 @@
 
 - AWS Skill Builder (official, free practice questions)
 - AWS Cloud Practitioner Essentials (free official course)
-- Practice exam — aim for consistent 80%+ before scheduling the real exam
-
-## Notes / Weak Areas
-
-*(Update this section as study progresses — track specific topics that need review before exam day.)*
-
--
--
--
+- Practice exam: aim for consistent 80%+ before scheduling the real exam

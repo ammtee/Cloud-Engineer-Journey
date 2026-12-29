@@ -1,7 +1,7 @@
-# AWS Certified Solutions Architect – Associate (SAA-C03)
+# AWS Certified Solutions Architect Associate (SAA-C03)
 
-**Status:** 🔄 In Progress
-**Prerequisite recommendation:** Complete CLF-C02 first (see `clf-c02-cloud-practitioner.md`)
+**Status:** Studying
+CLF-C02 done (see `clf-c02-cloud-practitioner.md`), so this is the next step.
 
 ## Exam Overview
 
@@ -25,9 +25,9 @@
 ## Study Plan Checklist
 
 ### Domain 1: Design Secure Architectures
-- [ ] IAM deep dive — policies, roles, cross-account access (see [04-AWS/iam.md](../04-AWS/iam.md))
-- [ ] VPC security — Security Groups vs. NACLs (see [04-AWS/vpc.md](../04-AWS/vpc.md))
-- [ ] Encryption — KMS, encryption at rest and in transit
+- [ ] IAM deep dive: policies, roles, cross-account access (see [04-AWS/iam.md](../04-AWS/iam.md))
+- [ ] VPC security: Security Groups vs. NACLs (see [04-AWS/vpc.md](../04-AWS/vpc.md))
+- [ ] Encryption: KMS, encryption at rest and in transit
 - [ ] Secrets Manager vs. Systems Manager Parameter Store
 - [ ] S3 bucket policies, Block Public Access, Object Lock
 
@@ -41,13 +41,13 @@
 
 ### Domain 3: Design High-Performing Architectures
 - [ ] EC2 instance types and right-sizing (see [04-AWS/ec2.md](../04-AWS/ec2.md))
-- [ ] Caching strategies — CloudFront, ElastiCache
-- [ ] Storage performance — EBS volume types (gp3, io2), S3 performance patterns
-- [ ] Database performance — read replicas, DynamoDB partition keys, Aurora
-- [ ] Serverless performance patterns — Lambda concurrency, cold starts (see [04-AWS/lambda.md](../04-AWS/lambda.md))
+- [ ] Caching strategies: CloudFront, ElastiCache
+- [ ] Storage performance: EBS volume types (gp3, io2), S3 performance patterns
+- [ ] Database performance: read replicas, DynamoDB partition keys, Aurora
+- [ ] Serverless performance patterns: Lambda concurrency, cold starts (see [04-AWS/lambda.md](../04-AWS/lambda.md))
 
 ### Domain 4: Design Cost-Optimized Architectures
-- [ ] EC2 pricing models — On-Demand, Reserved, Spot, Savings Plans
+- [ ] EC2 pricing models: On-Demand, Reserved, Spot, Savings Plans
 - [ ] S3 storage classes and lifecycle policies (see [04-AWS/s3.md](../04-AWS/s3.md))
 - [ ] Right-sizing and Auto Scaling for cost efficiency
 - [ ] AWS Cost Explorer, Budgets, Trusted Advisor cost checks
@@ -71,7 +71,7 @@ Route 53 → CloudFront → S3 (private, via OAC)
 
 **Decoupled Processing:**
 ```
-Producer → SQS Queue → Consumer (EC2/Lambda) — absorbs traffic spikes, prevents overload
+Producer → SQS Queue → Consumer (EC2/Lambda), absorbs traffic spikes, prevents overload
 ```
 
 ## High-Yield Comparison Tables (Common Exam Traps)
@@ -83,7 +83,7 @@ Producer → SQS Queue → Consumer (EC2/Lambda) — absorbs traffic spikes, pre
 
 | SQS | SNS |
 |---|---|
-| Queue — pull-based, one consumer processes each message | Pub/sub — push-based, many subscribers receive each message |
+| Queue, pull-based, one consumer processes each message | Pub/sub, push-based, many subscribers receive each message |
 
 | Standard SQS | FIFO SQS |
 |---|---|
@@ -93,12 +93,4 @@ Producer → SQS Queue → Consumer (EC2/Lambda) — absorbs traffic spikes, pre
 
 - AWS Skill Builder official practice exam
 - Tutorials Dojo practice tests (widely recommended in the community)
-- Hands-on labs — actually building the 3-tier and serverless patterns above in the AWS Console/CLI reinforces retention far more than reading alone
-
-## Notes / Weak Areas
-
-*(Update this section as study progresses.)*
-
--
--
--
+- Hands-on labs: actually building the 3-tier and serverless patterns above in the AWS Console/CLI reinforces retention far more than reading alone
