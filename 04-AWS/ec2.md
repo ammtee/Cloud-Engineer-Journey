@@ -9,8 +9,8 @@ EC2 provides resizable virtual servers ("instances") in the cloud. Instead of bu
 | Concept | Description |
 |---|---|
 | **AMI (Amazon Machine Image)** | A template containing the OS and pre-installed software used to launch an instance |
-| **Instance Type** | Defines hardware specs (CPU, RAM, network) — e.g., `t3.micro`, `m5.large` |
-| **Instance Family** | Groups optimized for a purpose — `t` (burstable/general), `m` (balanced), `c` (compute-optimized), `r` (memory-optimized) |
+| **Instance Type** | Defines hardware specs (CPU, RAM, network), e.g., `t3.micro`, `m5.large` |
+| **Instance Family** | Groups optimized for a purpose: `t` (burstable/general), `m` (balanced), `c` (compute-optimized), `r` (memory-optimized) |
 | **Key Pair** | Public/private key used for SSH authentication instead of a password |
 | **Security Group** | A virtual firewall controlling inbound/outbound traffic to the instance |
 | **EBS (Elastic Block Store)** | Persistent block storage volume attached to an instance |
@@ -64,13 +64,13 @@ ssh -i my-key.pem ec2-user@<public-ip>
 | Level | Instance level | Subnet level |
 | Rules | Allow only (stateful) | Allow + Deny (stateless) |
 | Evaluation | All rules evaluated | Rules processed in order |
-| State | Stateful — return traffic auto-allowed | Stateless — must explicitly allow return traffic |
+| State | Stateful, return traffic auto-allowed | Stateless, must explicitly allow return traffic |
 
 ## Best Practices
 
-- Never hardcode credentials on an instance — use an **IAM role** instead
+- Never hardcode credentials on an instance. Use an **IAM role** instead
 - Use **Security Groups** as the primary firewall; keep NACLs for broad subnet-level rules
-- Right-size instances — start small (`t3.micro`/`t3.small`) and scale based on actual CloudWatch metrics
+- Right-size instances: start small (`t3.micro`/`t3.small`) and scale based on actual CloudWatch metrics
 - Use **Auto Scaling Groups** for production workloads instead of manually managing individual instances
 - Tag every instance (`Name`, `Environment`, `Owner`) for cost tracking and organization
 - Enable **termination protection** on production instances to prevent accidental deletion
@@ -78,13 +78,13 @@ ssh -i my-key.pem ec2-user@<public-ip>
 ## Interview Prep
 
 **Q: What's the difference between stopping and terminating an instance?**
-Stopping shuts the instance down but preserves the EBS volume and instance configuration — you can start it again later and it keeps its instance ID. Terminating permanently deletes the instance; by default the root EBS volume is deleted too, and the instance ID can never be reused.
+Stopping shuts the instance down but preserves the EBS volume and instance configuration. You can start it again later and it keeps its instance ID. Terminating permanently deletes the instance; by default the root EBS volume is deleted too, and the instance ID can never be reused.
 
 **Q: When would you use Spot Instances vs. On-Demand?**
-Spot Instances fit workloads that can tolerate interruption — batch processing, CI/CD runners, non-critical background jobs — because AWS can reclaim them with only a 2-minute warning in exchange for up to 90% cost savings. On-Demand suits workloads needing guaranteed availability, like production web servers with unpredictable traffic.
+Spot Instances fit workloads that can tolerate interruption (batch processing, CI/CD runners, non-critical background jobs), because AWS can reclaim them with only a 2-minute warning in exchange for up to 90% cost savings. On-Demand suits workloads needing guaranteed availability, like production web servers with unpredictable traffic.
 
 **Q: How do Security Groups differ from Network ACLs?**
-Security Groups operate at the instance level and are stateful — if you allow inbound traffic, the response is automatically allowed out. Network ACLs operate at the subnet level, are stateless (you must explicitly allow both directions), and support explicit deny rules, which Security Groups don't.
+Security Groups operate at the instance level and are stateful. If you allow inbound traffic, the response is automatically allowed out. Network ACLs operate at the subnet level, are stateless (you must explicitly allow both directions), and support explicit deny rules, which Security Groups don't.
 
 **Q: How would you secure SSH access to an EC2 instance in production?**
 Restrict the Security Group's inbound SSH rule to a specific IP range (not `0.0.0.0/0`), use key-pair authentication instead of passwords, consider AWS Systems Manager Session Manager to avoid opening port 22 entirely, and disable root login.
