@@ -1,74 +1,58 @@
-# Hi, I'm Muzammil Tariq 👋
+# Cloud Engineer Journey
 
-Cloud & Infrastructure Engineer in training | AWS-focused | Co-founder @ MotionCut Productions
+Hi, I'm Muzammil. I finished my BS in Computer Science in June 2026, I live in Jubail, Saudi Arabia, and I'm working toward my first role in cloud or IT support. This repo holds my study notes. The hands-on projects each have their own repo, linked below.
 
-I'm a Computer Science graduate transitioning into cloud infrastructure, currently working toward the **AWS Certified Cloud Practitioner (CLF-C02)** and **AWS Certified Solutions Architect – Associate (SAA-C03)**. This repository is my technical portfolio: hands-on notes, lab work, and projects covering networking, Linux, AWS, and Docker — built the way I'd document real infrastructure work, not a daily diary.
+Before IT I worked in graphic design for several years, including co-founding a small video and design studio (MotionCut Productions) where I handled clients and a remote team of twelve. The habits I'm bringing from that: write things down, keep the client updated, and make repeat work follow the same steps every time.
 
-I'm currently targeting full-time Junior Cloud Engineer roles, with a particular focus on opportunities in **Saudi Arabia**.
-
----
-
-## 🧰 Tech Stack
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=FF9900)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-## 🎓 Certifications
+## Certifications
 
 | Certification | Status |
 |---|---|
-| AWS Certified Cloud Practitioner (CLF-C02) | 🔄 In Progress |
-| AWS Certified Solutions Architect – Associate (SAA-C03) | 🔄 In Progress |
-| CompTIA Security+ | 📋 Planned |
+| AWS Certified Cloud Practitioner (CLF-C02) | Earned |
+| ITIL 4 Foundation | Earned |
+| AWS Certified Solutions Architect Associate (SAA-C03) | Studying |
+| AWS Certified Developer Associate (DVA-C02) | Studying |
+| CompTIA Security+ (SY0-701) | Planned |
 
-## 📚 Repository Structure
+## Projects
 
-```
-Cloud-Engineer-Journey/
-│
-├── 01-Networking/      Networking fundamentals, OSI model, TCP/IP, DNS
-├── 02-Linux/           Linux administration, permissions, shell scripting
-├── 03-Git/             Git & GitHub workflows, branching strategies
-├── 04-AWS/             Core AWS services (EC2, IAM, S3, VPC, Lambda, RDS...)
-├── 05-Docker/          Containers, Dockerfiles, Docker Compose
-├── 06-Projects/        Applied projects (Cloud Resume Challenge, deployments)
-├── 07-Certifications/  Study notes and exam prep tracking
-└── 08-Interview-Prep/  Common interview questions & scenario answers
-```
-
-Each topic folder contains structured Markdown notes — explanations, commands, and where relevant, diagrams and real-world scenarios — rather than unstructured daily logs.
-
-## 🚀 Featured Projects
-
-| Project | Description | Status |
+| Repo | What it is | Stack |
 |---|---|---|
-| [Cloud Resume Challenge](./06-Projects/cloud-resume-challenge.md) | Static resume site on AWS (S3, CloudFront, Route 53, Lambda, DynamoDB) | 📝 Documented — build in progress |
-| [Portfolio Website](./06-Projects/portfolio-website.md) | Personal portfolio deployed via AWS static hosting (S3 + CloudFront + OAC) | 📝 Documented — build pending |
-| [Docker Deployment Lab](./06-Projects/docker-deployment-lab.md) | Multi-container app deployed with Docker Compose → ECS Fargate | 📝 Documented — build pending |
+| [cloud-resume-challenge](https://github.com/ammtee/cloud-resume-challenge) | My resume as a website with a visitor counter, deployed by GitHub Actions | S3, CloudFront, Route 53, Lambda, DynamoDB, IAM, GitHub Actions |
+| [aws-network-lab](https://github.com/ammtee/aws-network-lab) | Custom VPC with public and private subnets, a bastion host and least privilege IAM, built with the AWS CLI | VPC, EC2, IAM, security groups, route tables |
+| [portfolio-website](https://github.com/ammtee/portfolio-website) | Static site on a private S3 bucket behind CloudFront with HTTPS and a custom domain | S3, CloudFront, OAC, ACM, Route 53 |
+| [linux-admin-lab](https://github.com/ammtee/linux-admin-lab) | Key-only SSH and Bash scripts for user setup, health checks, backups and log cleanup | Ubuntu, SSH, Bash, cron |
+| [docker-deployment-lab](https://github.com/ammtee/docker-deployment-lab) | A three-container help desk app that starts with one command | Docker, Compose, Nginx, Python, MySQL |
+| [it-support-toolkit](https://github.com/ammtee/it-support-toolkit) | PowerShell for AD onboarding and offboarding, password resets, inventory, printers and network checks | PowerShell, Active Directory, Microsoft Graph |
+| [windows-ad-homelab](https://github.com/ammtee/windows-ad-homelab) | Windows Server domain with DNS, DHCP, OUs and Group Policy, plus practice exercises | Windows Server 2022, Hyper-V |
+| [service-desk-kb](https://github.com/ammtee/service-desk-kb) | Knowledge-base articles, an incident SOP and ticket, escalation and RCA templates | ITIL 4 |
+| [networking-lab](https://github.com/ammtee/networking-lab) | Subnet calculator, subnetting practice, a VLAN lab and Wireshark walkthroughs | Python, Packet Tracer, Wireshark |
 
-## 🎯 Current Focus
+Each project README has a status list, so you can see what's written and what's deployed.
 
-- [x] Networking fundamentals — documented
-- [x] Linux administration essentials — documented
-- [x] AWS core services (EC2, IAM, S3, VPC, Lambda, RDS) — documented
-- [x] Docker fundamentals — documented
-- [x] Interview prep compiled (technical + behavioral)
-- [ ] AWS Cloud Practitioner exam — study in progress, exam not yet scheduled
-- [ ] AWS Solutions Architect Associate exam — study in progress, exam not yet scheduled
-- [ ] Cloud Resume Challenge — architecture documented, build not yet started
-- [ ] Portfolio Website — architecture documented, build not yet started
-- [ ] Docker Deployment Lab — architecture documented, build not yet started
+## Notes in this repo
 
-## 📫 Contact
+```
+01-Networking/      OSI model, TCP/IP, DNS, subnetting basics
+02-Linux/           file system, permissions, users, SSH, services
+03-Git/             everyday Git, branching and pull requests
+04-AWS/             EC2, IAM, S3, VPC, Lambda, RDS
+05-Docker/          images, containers, Dockerfiles, Compose
+06-Projects/        short pointers to the project repos
+07-Certifications/  exam notes for CLF-C02, ITIL 4 and SAA-C03
+08-Interview-Prep/  technical questions and my own STAR stories
+```
 
-- **LinkedIn:** [linkedin.com/in/muzammil-tariq](https://www.linkedin.com/in/muzammil-tariq/)
-- **Email:** [muzammiltariq1234@gmail.com](mailto:muzammiltariq1234@gmail.com)
-- **Portfolio:** 
+## What I'm working on now
 
----
+- [x] AWS Certified Cloud Practitioner
+- [x] ITIL 4 Foundation
+- [x] Project code and guides for all nine repos
+- [ ] Deploying the cloud projects on my AWS free tier account
+- [ ] Building the Windows AD home lab and running its exercises
+- [ ] AWS Solutions Architect Associate exam
 
-⭐ If you're a recruiter or hiring manager, feel free to explore the folders above — each one reflects hands-on study and practical application, not just theory.
+## Contact
+
+- LinkedIn: [linkedin.com/in/muzammil-tariq](https://www.linkedin.com/in/muzammil-tariq/)
+- Email: [muzammiltariq1234@gmail.com](mailto:muzammiltariq1234@gmail.com)
