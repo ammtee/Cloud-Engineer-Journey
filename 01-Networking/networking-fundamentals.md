@@ -1,6 +1,6 @@
 # Networking Fundamentals
 
-Foundational networking concepts relevant to cloud infrastructure work — the basis for understanding AWS VPCs, subnets, routing, and security groups later in this repository.
+Foundational networking concepts relevant to cloud infrastructure work, and the basis for understanding AWS VPCs, subnets, routing, and security groups later in this repository.
 
 ## What is a Network?
 
@@ -14,7 +14,7 @@ A network is a collection of interconnected devices that communicate and share r
 | WAN | Wide Area Network | Spans cities, countries, or continents |
 | MAN | Metropolitan Area Network | A city or large campus |
 
-The Internet itself is essentially the largest WAN — a global network connecting millions of interconnected devices and smaller networks.
+The Internet itself is essentially the largest WAN: a global network connecting millions of interconnected devices and smaller networks.
 
 ## The OSI Model
 
@@ -34,8 +34,8 @@ A 7-layer conceptual framework describing how data moves across a network:
 
 TCP/IP is the practical protocol suite the Internet actually runs on:
 
-- **TCP (Transmission Control Protocol):** Connection-oriented, reliable, ordered delivery — used for HTTP, SSH, database connections.
-- **UDP (User Datagram Protocol):** Connectionless, faster but no delivery guarantee — used for DNS lookups, video streaming.
+- **TCP (Transmission Control Protocol):** Connection-oriented, reliable, ordered delivery: used for HTTP, SSH, database connections.
+- **UDP (User Datagram Protocol):** Connectionless, faster but no delivery guarantee. Used for DNS lookups, video streaming.
 
 ## IP Addressing
 
@@ -45,9 +45,9 @@ An IP address uniquely identifies a device on a network.
 - **IPv6 example:** `2001:db8::1` (128-bit, designed to solve IPv4 exhaustion)
 
 **Private vs. Public IP ranges (IPv4):**
-- `10.0.0.0 – 10.255.255.255`
-- `172.16.0.0 – 172.31.255.255`
-- `192.168.0.0 – 192.168.255.255`
+- `10.0.0.0 to 10.255.255.255`
+- `172.16.0.0 to 172.31.255.255`
+- `192.168.0.0 to 192.168.255.255`
 
 These private ranges matter directly when designing AWS VPC CIDR blocks.
 
@@ -89,7 +89,7 @@ This is directly relevant to AWS Route 53 later in this repository.
 ## Interview Prep
 
 **Q: What's the difference between TCP and UDP?**
-TCP is connection-oriented and guarantees ordered, reliable delivery (used where accuracy matters, like file transfers or database queries). UDP is connectionless and faster, but doesn't guarantee delivery — used where speed matters more than perfection, like video streaming or DNS lookups.
+TCP is connection-oriented and guarantees ordered, reliable delivery (used where accuracy matters, like file transfers or database queries). UDP is connectionless and faster, but doesn't guarantee delivery. It's used where speed matters more than perfection, like video streaming or DNS lookups.
 
 **Q: Walk me through what happens when you type a URL into a browser.**
 DNS resolves the domain to an IP address → the browser opens a TCP connection to that IP (typically over port 443 for HTTPS) → a TLS handshake is negotiated → the browser sends an HTTP request → the server responds with the requested content → the browser renders it.
