@@ -1,6 +1,6 @@
-# Technical Interview Prep — Consolidated
+# Technical interview prep
 
-This file pulls together the interview questions scattered across each topic doc in this repository into a single study reference, organized by category. Each topic doc also has its own "Interview Prep" section with full context — this is meant for quick review and mock-interview practice.
+This file pulls together the interview questions scattered across each topic doc in this repository into a single study reference, organized by category. Each topic doc also has its own "Interview Prep" section with full context. This is meant for quick review and mock-interview practice.
 
 ## Networking
 
@@ -35,42 +35,42 @@ This file pulls together the interview questions scattered across each topic doc
 
 *(Full answers: [03-Git/git-basics.md](../03-Git/git-basics.md), [03-Git/branching-and-workflow.md](../03-Git/branching-and-workflow.md))*
 
-## AWS — IAM
+## AWS: IAM
 
 - What's the difference between an IAM user and an IAM role?
 - What is the principle of least privilege, and why does it matter?
 - How would you grant an EC2 instance access to an S3 bucket without hardcoding credentials?
 - What's the difference between identity-based and resource-based policies?
 
-## AWS — EC2
+## AWS: EC2
 
 - What's the difference between stopping and terminating an instance?
 - When would you use Spot Instances vs. On-Demand?
 - How do Security Groups differ from Network ACLs?
 - How would you secure SSH access to an EC2 instance in production?
 
-## AWS — VPC
+## AWS: VPC
 
 - What's the difference between a public and private subnet?
 - Why would you put a database in a private subnet?
 - What's the difference between a NAT Gateway and an Internet Gateway?
 - How would you design a VPC for a 3-tier web application?
 
-## AWS — S3
+## AWS: S3
 
 - What's the difference between S3 and EBS?
 - How would you make an S3 bucket serve a static website securely?
 - What are S3 storage classes, and why do they matter for cost?
 - What does S3 versioning protect against, and what doesn't it protect against?
 
-## AWS — RDS
+## AWS: RDS
 
 - What's the difference between Multi-AZ and a Read Replica?
 - How would you recover a database to a specific point in time before a bad deployment?
 - Why should an RDS instance be in a private subnet?
 - What's the tradeoff of enabling Multi-AZ?
 
-## AWS — Lambda
+## AWS: Lambda
 
 - What is a cold start, and how would you reduce its impact?
 - How is Lambda billed, and how does that affect design decisions?
@@ -106,6 +106,6 @@ This file pulls together the interview questions scattered across each topic doc
 ## How to Use This File
 
 1. Cover the answer sections in each topic doc, try answering out loud first
-2. Time yourself — aim to answer each in under 90 seconds, the way a real interview moves
+2. Time yourself: aim to answer each in under 90 seconds, the way a real interview moves
 3. For scenario-style questions ("how would you design X"), practice sketching the architecture on a whiteboard or paper, not just describing it verbally
 4. Revisit this list a few days before any interview as a fast full-repo refresher

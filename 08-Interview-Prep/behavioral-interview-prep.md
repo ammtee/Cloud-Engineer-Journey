@@ -1,49 +1,46 @@
-# Behavioral Interview Prep
+# Behavioral interview prep
 
-Junior Cloud Engineer interviews aren't purely technical — expect behavioral questions probing how you work, communicate, and handle ambiguity. This doc frames answers around real background: co-founding MotionCut Productions, the Junior Cloud Engineer internship, and this self-directed learning journey.
+My own STAR stories, so I'm not making them up on the spot. Everything here is from things I actually did.
 
-## The STAR Method
+STAR: Situation, Task, Action, Result. Keep each answer to one or two minutes and finish on the result.
 
-Structure every behavioral answer as:
-- **S**ituation — brief context
-- **T**ask — what needed to happen
-- **A**ction — what *you* specifically did
-- **R**esult — the outcome, ideally with a measurable detail
+## Tell me about yourself
 
-## Common Questions & How to Approach Them
+I'm a Computer Science graduate from KFUEIT, finished in June 2026, and I live in Jubail. Before IT I worked in graphic design and co-founded MotionCut Productions, a video and design studio where I was the main contact for 25+ clients and led a remote team of 8 editors and 4 designers. I've since earned the AWS Cloud Practitioner and ITIL 4 Foundation certifications, I'm studying for Solutions Architect Associate, and I've built a set of cloud and IT support labs that are all on my GitHub. I'm looking for an L1 service desk or junior cloud role where I can start solving real tickets and grow from there.
 
-**"Tell me about yourself."**
-A tight narrative arc works best: Computer Science background → co-founded MotionCut Productions (managing 25+ clients, hiring, operations) → completed a Junior Cloud Engineer internship working with AWS infrastructure and MySQL → currently deepening that with CLF-C02/SAA-C03 certification study and hands-on projects like the Cloud Resume Challenge → now looking to bring that combination of technical and operational experience to a full-time Cloud Engineer role.
+## Why IT, coming from design?
 
-**"Why cloud engineering, coming from a content/design agency background?"**
-Frame MotionCut's operational side as the bridge: running client infrastructure, coordinating a team, and solving practical business problems built the same problem-solving instincts cloud work demands — the internship made that concrete, hands-on with real AWS infrastructure, and it's what pulled the focus toward infrastructure work specifically.
+The part of running MotionCut that carries over best is the process side: briefing templates, review stages, written standards so work didn't depend on who picked it up. That's service desk thinking. I studied CS, so moving into IT is going back to what I trained for, with real experience handling clients and deadlines on top.
 
-**"Describe a time you had to learn something quickly."**
-Draw from the internship itself (ramping up on AWS/MySQL in a live environment) or from this very portfolio-building process — going from "forgot to document the roadmap" to a structured, professional GitHub in a matter of days by breaking it into stages.
+## A time you managed a lot of requests at once
 
-**"Tell me about a time you managed competing priorities."**
-MotionCut naturally supplies this — juggling multiple client deliverables (video editing, design, social management) simultaneously while also handling hiring and business operations is a strong, real example of prioritization under real constraints.
+S: At MotionCut and in freelance work I supported 20+ international youth summits. Requests came from several organisers in different time zones, often with same-day changes.
+T: Deliver everything on time without mistakes in names or details.
+A: I set up batch templates that generated the personalised graphics from a spreadsheet, so a change meant editing one row instead of redoing a design. I kept one list of open requests and told each organiser when to expect their files.
+R: Over 2,000 personalised delegate graphics delivered, and a repetitive manual task became a repeatable, documented process.
 
-**"Describe a conflict with a client or team member and how you resolved it."**
-Draw from actual MotionCut client management experience — the interviewer wants to see calm, professional conflict resolution, not perfection. Focus on what was communicated and what changed as a result.
+## A time you made a repeated task more reliable
 
-**"Where do you see yourself in a few years?"**
-Tie it back to concrete, visible progress: certifications in progress now (CLF-C02, SAA-C03), moving toward more advanced AWS specializations (e.g., DevOps or Security tracks) as hands-on experience grows in a Junior Cloud Engineer role.
+S: With 12 people on the MotionCut team, the same client job came out differently depending on who did it.
+T: Make repeat work consistent.
+A: I introduced briefing templates, review stages and written delivery standards, the same idea as a KB article or SOP.
+R: Recurring work followed the same procedure no matter who on the team picked it up.
 
-**"Why are you interested in opportunities in Saudi Arabia specifically?"**
-Be ready with a genuine, specific answer — reference the region's active cloud/tech investment (Vision 2030, NEOM, growth in companies like STC and Saudi Aramco's digital initiatives) rather than a generic "good opportunity" answer. Specificity signals real research, not a copy-paste application.
+## A difficult client
 
-## Questions to Ask the Interviewer
+Pick a real MotionCut example. Focus on listening, confirming in writing what they need, giving a clear time for the next update and keeping it. That maps straight to keeping a user informed on a ticket.
 
-Asking good questions signals genuine interest and technical curiosity:
-- "What does the AWS environment look like here — mostly EC2/VPC-based, or more serverless-first?"
-- "What does the on-call or incident response process look like for the infrastructure team?"
-- "What's the path for a Junior Cloud Engineer to grow into more senior infrastructure or DevOps work here?"
-- "Are there internal certifications or AWS training programs supported by the company?"
+## A time you learned something quickly
 
-## Practical Tips
+Going from CS graduate to AWS Cloud Practitioner and ITIL 4 Foundation, and building these labs: I broke it into small pieces (one service, one script, one KB article at a time) and wrote everything down as I went. This repo is the record of it.
 
-- Have 3–4 STAR stories prepared and ready to adapt to different questions — most behavioral questions map to a small set of core stories
-- Keep answers to roughly 1–2 minutes — long enough for depth, short enough to hold attention
-- Always end with the *result* — quantify it where possible (number of clients, time saved, issue resolved)
-- It's fine to reference this GitHub portfolio directly in an interview ("I actually documented this project — happy to walk you through the architecture") — it's a strong, concrete talking point
+## Why Saudi Arabia?
+
+I already live here, in Jubail. The country is investing heavily in digital services and data centres under Vision 2030, which means a lot of service desk, infrastructure and cloud roles, and I want to grow with that instead of moving somewhere else.
+
+## Questions to ask them
+
+- What does a normal day look like for L1 here? Phone, portal, walk-ups?
+- Which ticketing system do you use, and how are SLAs measured?
+- How does escalation to L2 work, and can L1 shadow L2 to learn?
+- Do you support certifications like Security+ or AWS?
