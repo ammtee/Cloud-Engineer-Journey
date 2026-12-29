@@ -16,7 +16,7 @@ dig example.com            # detailed DNS lookup
 
 ## SSH (Secure Shell)
 
-SSH is the standard way to remotely and securely administer Linux servers — directly relevant to managing EC2 instances.
+SSH is the standard way to remotely and securely administer Linux servers, and it's how you manage EC2 instances.
 
 ```bash
 ssh user@hostname                     # connect
@@ -26,7 +26,7 @@ ssh-copy-id user@hostname               # copy your public key to a remote serve
 scp file.txt user@host:/remote/path     # copy a file over SSH
 ```
 
-**Key-based vs. password authentication:** Key-based auth is strongly preferred in production — it's far harder to brute-force than a password, and it's the default method AWS uses for EC2 access.
+**Key-based vs. password authentication:** Key-based auth is strongly preferred in production. It's far harder to brute-force than a password, and it's the default method AWS uses for EC2 access.
 
 ## SSH Config File
 
@@ -80,15 +80,15 @@ sudo ufw allow 80,443/tcp     # allow HTTP/HTTPS
 sudo ufw enable                # enable the firewall
 ```
 
-On an EC2 instance, both the **Security Group** (AWS-level) and any OS-level firewall (like `ufw`) can block traffic — both need to allow a port for it to be reachable.
+On an EC2 instance, both the **Security Group** (AWS-level) and any OS-level firewall (like `ufw`) can block traffic. Both need to allow a port for it to be reachable.
 
 ## Best Practices
 
 - Disable password authentication for SSH in production (`PasswordAuthentication no` in `/etc/ssh/sshd_config`), rely on keys only
-- Keep systems patched — `sudo apt update && sudo apt upgrade` regularly, or automate with tools like `unattended-upgrades`
+- Keep systems patched: `sudo apt update && sudo apt upgrade` regularly, or automate with tools like `unattended-upgrades`
 - Use `systemctl enable` for any service that should survive a reboot
 - Monitor `journalctl` or `/var/log` for service failures rather than assuming things are running
-- Never disable the firewall entirely — restrict it to exactly the ports needed
+- Never disable the firewall entirely: restrict it to exactly the ports needed
 
 ## Interview Prep
 
@@ -96,7 +96,7 @@ On an EC2 instance, both the **Security Group** (AWS-level) and any OS-level fir
 Keys are cryptographically much harder to brute-force than passwords, and they eliminate the risk of weak or reused passwords. AWS EC2 instances are provisioned with key-based auth by default for exactly this reason.
 
 **Q: How would you troubleshoot a service that isn't responding on its expected port?**
-Check the service is actually running (`systemctl status`), check what's listening on that port (`ss -tulpn`), check the OS firewall (`ufw status`), and if it's a cloud instance, check the Security Group rules too — the request has to clear every layer.
+Check the service is actually running (`systemctl status`), check what's listening on that port (`ss -tulpn`), check the OS firewall (`ufw status`), and if it's a cloud instance, check the Security Group rules too. The request has to clear every layer.
 
 **Q: What's the difference between `systemctl start` and `systemctl enable`?**
 `start` runs the service immediately but doesn't affect boot behavior. `enable` configures the service to start automatically on the next boot, but doesn't start it right now. In practice you often run both together for a service that should be running now and persist across reboots.

@@ -7,7 +7,7 @@
 | `/` | Root of the entire filesystem |
 | `/home` | User home directories |
 | `/etc` | System-wide configuration files |
-| `/var` | Variable data — logs, caches, spool files |
+| `/var` | Variable data: logs, caches, spool files |
 | `/var/log` | System and application log files |
 | `/tmp` | Temporary files, cleared on reboot |
 | `/usr` | User-installed software and libraries |
@@ -17,7 +17,7 @@
 
 ## File Permissions
 
-Every file has three permission sets — **owner**, **group**, and **others** — each with **read (r)**, **write (w)**, and **execute (x)**.
+Every file has three permission sets, **owner**, **group**, and **others**, each with **read (r)**, **write (w)**, and **execute (x)**.
 
 ```
 -rwxr-xr-- 1 muzammil devs 1024 Aug 12 10:00 deploy.sh
@@ -63,7 +63,7 @@ sudo passwd jane           # set/change password
 groups jane                # list jane's groups
 ```
 
-`sudo` grants temporary elevated privileges for a single command, rather than logging in as root directly — the safer default for administrative tasks.
+`sudo` grants temporary elevated privileges for a single command, rather than logging in as root directly. It's the safer default for administrative tasks.
 
 ## Essential Commands
 
@@ -87,22 +87,22 @@ kill -9 <PID>          # force-kill a process
 
 ## Best Practices
 
-- Avoid `chmod 777` — it grants everyone full access and is a common security red flag
+- Avoid `chmod 777`: it grants everyone full access and is a common security red flag
 - Use `sudo` for individual privileged commands instead of logging in as root
-- Restrict SSH key files to `600` (`chmod 600 ~/.ssh/id_rsa`) — SSH refuses to use overly permissive keys
+- Restrict SSH key files to `600` (`chmod 600 ~/.ssh/id_rsa`). SSH refuses to use overly permissive keys
 - Regularly check `/var/log` for errors and unusual activity
 - Use `find` and `grep` together for troubleshooting instead of manually browsing large directories
 
 ## Interview Prep
 
 **Q: What does `chmod 755` mean?**
-It sets owner permissions to read/write/execute (`7`), and group/others to read/execute (`5` each) — a common setting for scripts and directories where the owner needs full control but others only need to run/view, not modify.
+It sets owner permissions to read/write/execute (`7`), and group/others to read/execute (`5` each). It's a common setting for scripts and directories where the owner needs full control but others only need to run/view, not modify.
 
 **Q: What's the difference between a hard link and a symbolic link?**
-A hard link is a second directory entry pointing to the same inode (same data on disk) — deleting the original doesn't remove the data as long as a hard link exists. A symbolic link (symlink) is a separate file that just points to a path; if the original is deleted, the symlink breaks.
+A hard link is a second directory entry pointing to the same inode (same data on disk). Deleting the original doesn't remove the data as long as a hard link exists. A symbolic link (symlink) is a separate file that just points to a path; if the original is deleted, the symlink breaks.
 
 **Q: How would you find out what's consuming disk space on a server?**
 Start with `df -h` to see overall usage per filesystem, then `du -sh /*` (or a specific directory) to narrow down which directory is largest, drilling deeper level by level until you find the specific files or logs responsible.
 
 **Q: Why is `chmod 777` considered bad practice?**
-It grants read, write, and execute permissions to the owner, group, and everyone else — meaning any user on the system (or process running as any user) can modify or execute the file. It's almost always a sign that proper ownership/permissions weren't configured, and it's a common target in security audits.
+It grants read, write, and execute permissions to the owner, group, and everyone else. That means any user on the system (or process running as any user) can modify or execute the file. It's almost always a sign that proper ownership/permissions weren't configured, and it's a common target in security audits.
