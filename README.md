@@ -18,9 +18,9 @@ Before IT I worked in graphic design for several years, including co-founding a 
 
 | Repo | What it is | Stack |
 |---|---|---|
-| [cloud-resume-challenge](https://github.com/ammtee/cloud-resume-challenge) | My resume as a website with a visitor counter, deployed by GitHub Actions | S3, CloudFront, Route 53, Lambda, DynamoDB, IAM, GitHub Actions |
-| [aws-network-lab](https://github.com/ammtee/aws-network-lab) | Custom VPC with public and private subnets, a bastion host and least privilege IAM, built with the AWS CLI | VPC, EC2, IAM, security groups, route tables |
-| [portfolio-website](https://github.com/ammtee/portfolio-website) | Static site on a private S3 bucket behind CloudFront with HTTPS and a custom domain | S3, CloudFront, OAC, ACM, Route 53 |
+| [cloud-resume-challenge](https://github.com/ammtee/cloud-resume-challenge) | My resume as a website with a visitor counter, deployed by GitHub Actions. [Live](https://d1usoyd13ixp69.cloudfront.net) | S3, CloudFront, Lambda, DynamoDB, IAM, GitHub Actions (OIDC) |
+| [aws-network-lab](https://github.com/ammtee/aws-network-lab) | Custom VPC with public and private subnets, a bastion host and least privilege IAM, built with the AWS CLI and tested (9/9 checks) | VPC, EC2, IAM, security groups, route tables |
+| [portfolio-website](https://github.com/ammtee/portfolio-website) | Static site on a private S3 bucket behind CloudFront with HTTPS. [Live](https://d1atll105ofo4c.cloudfront.net) | S3, CloudFront, OAC |
 | [linux-admin-lab](https://github.com/ammtee/linux-admin-lab) | Key-only SSH and Bash scripts for user setup, health checks, backups and log cleanup | Ubuntu, SSH, Bash, cron |
 | [docker-deployment-lab](https://github.com/ammtee/docker-deployment-lab) | A three-container help desk app that starts with one command | Docker, Compose, Nginx, Python, MySQL |
 | [it-support-toolkit](https://github.com/ammtee/it-support-toolkit) | PowerShell for AD onboarding and offboarding, password resets, inventory, printers and network checks | PowerShell, Active Directory, Microsoft Graph |
@@ -28,7 +28,7 @@ Before IT I worked in graphic design for several years, including co-founding a 
 | [service-desk-kb](https://github.com/ammtee/service-desk-kb) | Knowledge-base articles, an incident SOP and ticket, escalation and RCA templates | ITIL 4 |
 | [networking-lab](https://github.com/ammtee/networking-lab) | Subnet calculator, subnetting practice, a VLAN lab and Wireshark walkthroughs | Python, Packet Tracer, Wireshark |
 
-Each project README has a status list, so you can see what's written and what's deployed.
+Each project README has a status list and, where it ran on AWS, the test output.
 
 ## Notes in this repo
 
@@ -48,7 +48,8 @@ Each project README has a status list, so you can see what's written and what's 
 - [x] AWS Certified Cloud Practitioner
 - [x] ITIL 4 Foundation
 - [x] Project code and guides for all nine repos
-- [ ] Deploying the cloud projects on my AWS free tier account
+- [x] Resume site and portfolio live on AWS, network, Linux and Docker labs tested on EC2
+- [ ] Custom domain in Route 53 for the two sites
 - [ ] Building the Windows AD home lab and running its exercises
 - [ ] AWS Solutions Architect Associate exam
 
